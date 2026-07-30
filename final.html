@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arfa| Web Developer Portfolio</title>
+
+    <meta name="description" content="Full Stack Web Developer Portfolio">
+    <meta name="keywords" content="Web Developer, HTML, CSS, JavaScript, React, Portfolio">
+    <meta name="author" content="Arfa">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="shortcut icon" href="./favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Header + Navigation-->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main Navigation">
+
+            <div class="logo">
+                <strong>Arfa</strong>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+    <!-- FOR DARK MODE -->  
+     <button class=""theme toggle" area-label=""Toggle Dark Mode" title=""Toggle Dark Mode"></button>     
+
+            <button class="theme-toggle"
+                title="Toggle Dark Mode"
+                aria-label="Toggle Dark Mode">
+                🌛
+            </button>
+
+            <button class="menu-toggle"
+                aria-label="Toggle Navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- Hero -->
+        <section id="hero" class="hero-section">
+
+            <h1>
+                Hi, <span class="highlight">I'm Arfa</span>
+            </h1>
+
+            <p class="tagline">
+                I build beautiful, fast, accessible websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <figure class="profile-figure">
+                    <img
+                        src="profile.jpg" alt="Portrait of Arfa"
+                        alt="Portrait of Arfa"
+                        width="200"
+                        height="250">
+
+                    <figcaption>
+                        Arfa – Web Developer
+                    </figcaption>
+                </figure>
+
+                <article class="about-text">
+                    <p>
+                        I'm a passionate web developer who enjoys building
+                        modern, responsive, and user-friendly websites using
+                        HTML, CSS, JavaScript, and React.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="skills-section">
+
+            <h2>Skills</h2>
+
+            <div class="skills-grid">
+                <div class="skill-item">HTML</div>
+                <div class="skill-item">CSS</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">React</div>
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+         <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <div class= "project-filters">
+                <!--The data-filter attribute is what our JS will read-->
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn active" data-filter="web">Web</button>
+                <button class="filter-btn active" data-filter="design">Design</button>
+            </div>
+            <div class="projects-grid">
+
+            <article class="project-card" data-category="Web Development" data-year="2026">
+        <img src="favicon.png" alt="Screenshot of Weather App">
+        <h3>Weather App</h3>
+        <p>Real-time weather dashboard using API integration.</p>
+        <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">API</span>
+        </div>
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn">GitHub</a>
+    </article>
+
+    <article class="project-card" data-category="Web Development" data-year="2026">
+        <img src="favicon.png" alt="Screenshot of Portfolio Website">
+        <h3>Portfolio Website</h3>
+        <p>A responsive personal portfolio built with HTML and CSS.</p>
+        <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+        </div>
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn">GitHub</a>
+    </article>
+
+    <article class="project-card" data-category="Web Development" data-year="2026">
+        <img src="favicon.png" alt="Screenshot of To-Do App">
+        <h3>To-Do App</h3>
+        <p>A simple task management application using JavaScript.</p>
+        <div class="project-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+        </div>
+        <a href="#" class="btn">Live Demo</a>
+        <a href="#" class="btn">GitHub</a>
+    </article>
+
+</div>
+       </section>
+
+   <!-- CONTACT SECTION --> 
+            <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form id="contact-form" action="#" method="POST" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </section>
+ 
+
+    </main>
+    
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>
+            &copy; <span class="footer-year"></span>
+            Arfa. Built with HTML, CSS &amp; JavaScript.
+        </p>
+
+        <nav aria-label="Social Links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+        </nav>
+    </footer>
+        Javascript will go here from Day 8!
+        <script src="script.js"></script>
+</body>
+</html>
